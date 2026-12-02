@@ -15,10 +15,10 @@
 ###   ●	Dependencies: Microsoft .Net 2.0 framework
 
 ## PROCEDURE:
-1.Open the Virtual Labs website and select the Grashof Four Bar Mechanism experiment. 
-2.Click on the Variables option and enter the required link lengths and input angle. 
-3.Press the Play button to run the simulation and observe the mechanism movement.
-4.Check the position, velocity and acceleration diagrams and record the results
+### 1.Open the Virtual Labs website and select the Grashof Four Bar Mechanism experiment.
+### 2.Click on the Variables option and enter the required link lengths and input angle. 
+### 3.Press the Play button to run the simulation and observe the mechanism movement.
+### 4.Check the position, velocity and acceleration diagrams and record the results
 <img width="978" height="373" alt="Screenshot 2026-12-02 161554" src="https://github.com/user-attachments/assets/ac6db1c9-b28d-4296-8c53-3ccced25f033" />
 <img width="992" height="393" alt="Screenshot 2026-12-02 161939" src="https://github.com/user-attachments/assets/138b6752-5bbf-4cdc-8027-9eb64468300d" />
 
