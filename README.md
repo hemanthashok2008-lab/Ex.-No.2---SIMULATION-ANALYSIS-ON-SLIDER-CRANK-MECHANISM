@@ -6,7 +6,6 @@
 ###   To determine & simulate the displacement & velocity analysis for the given slider crank mechanism. 
 ###   An engine mechanism is shown. The Crank CB = 200mm and the connecting rod BA = 600mm. In the position shown, the crankshaft has a speed of 50 rad/s and an angular acceleration of 800 rad/s2
 
-
 ## REQUIREMENTS:
 ###   ●	Virtual lab software
 ###   ●	Processor: Minimum 1.5 GHz
@@ -26,8 +25,6 @@
 <img width="985" height="660" alt="Screenshot 2026-12-02 161532" src="https://github.com/user-attachments/assets/46e0179c-ae04-4913-9e29-ba08d051514e" />
 <img width="978" height="467" alt="Screenshot 2026-12-02 161905" src="https://github.com/user-attachments/assets/c33c6a0b-8602-412a-ab04-051b93b9a7aa" />
 <img width="983" height="641" alt="Screenshot 2026-12-02 161919" src="https://github.com/user-attachments/assets/20d94014-434b-499c-9fc1-ca357bd9e031" />
-
-
 
 ### Name:A.HEMANTH
 ### Register Number:26004484
